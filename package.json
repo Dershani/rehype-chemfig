@@ -58,7 +58,7 @@
     "lint:fix": "oxlint --fix .",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "bun check --no-script",
     "test": "bun test",
     "examples:build": "bun scripts/build-examples.ts",
     "examples:check": "bun scripts/build-examples.ts --check",

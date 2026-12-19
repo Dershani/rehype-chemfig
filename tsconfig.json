@@ -12,6 +12,7 @@
     "sourceMap": true,
     "inlineSources": true,
     "lib": ["ES2022", "DOM"],
+    "types": ["node"],
     "outDir": "dist"
   },
   "include": ["src/**/*.ts", "test/**/*.ts", "demo/**/*.ts", "scripts/**/*.ts"]
