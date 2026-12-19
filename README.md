@@ -279,7 +279,7 @@ Text widths and label clipping are deterministic **estimates**, not browser-meas
 
 ## Development
 
-Use **Bun 1.4.2** (pinned in `package.json`). Commit `bun.lock` when changing dependencies; do not generate an npm lockfile.
+Use **Bun 1.5.0** (pinned in `package.json`). Commit `bun.lock` when changing dependencies; do not generate an npm lockfile.
 
 ```sh
 bun install --frozen-lockfile
