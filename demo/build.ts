@@ -1,5 +1,4 @@
 import { mkdir, readFile, writeFile, copyFile } from 'node:fs/promises';
-import { build } from 'esbuild';
 import { unified } from 'unified';
 import remarkParse from 'remark-parse';
 import remarkRehype from 'remark-rehype';
@@ -73,15 +72,6 @@ await Promise.all([
   copyFile(new URL('../src/styles.css', import.meta.url), new URL('chemfig.css', output)),
   copyFile(new URL('../README.md', import.meta.url), new URL('README.md', output)),
   copyFile(new URL('../assets/icon.svg', import.meta.url), new URL('icon.svg', output)),
-  build({
-    entryPoints: [new URL('./client.ts', import.meta.url).pathname],
-    outfile: new URL('client.js', output).pathname,
-    bundle: true,
-    format: 'esm',
-    platform: 'browser',
-    target: 'es2022',
-    minify: true,
-    sourcemap: true,
-  }),
 ]);
+// The browser bundle (client.js) is built by `bun build` in the demo:build script.
 console.log(`Generated ${output.pathname}index.html using remarkChemfig.`);
